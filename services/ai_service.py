@@ -60,7 +60,7 @@ Rules:
 """
 
     response = client.chat.completions.create(
-        model=os.getenv("OPENROUTER_MODEL"),
+    model="openrouter/free",
         messages=[
             {
                 "role": "user",
